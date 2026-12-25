@@ -1,6 +1,6 @@
-# AI for Everyone: privacy policy
+# AI Assured: privacy policy
 
-The privacy policy for the AI for Everyone Android app, served with GitHub Pages:
+The privacy policy for the AI Assured Android app, served with GitHub Pages:
 https://anoop900.github.io/afe-privacy/
 
 ## Prerequisites
@@ -10,7 +10,7 @@ https://anoop900.github.io/afe-privacy/
 ```
 python -m http.server 8000
 ```
-Open http://localhost:8000/ and you should see the page "AI for Everyone: Privacy Policy".
+Open http://localhost:8000/ and you should see the page "AI Assured: Privacy Policy".
 
 ## Licence
 The text is licensed under CC BY 4.0 (see LICENSE).
